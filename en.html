@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zmyslab</title><meta name="description" content="Zmyslab is a software studio from Poland. It makes mobile games, phone apps, websites and online shops.">
+<meta property="og:title" content="Zmyslab"><meta property="og:description" content="Zmyslab is a software studio from Poland. It makes mobile games, phone apps, websites and online shops."><meta property="og:type" content="website">
+<link rel="alternate" hreflang="pl" href="index.html"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icon.png">
+<style>
+@font-face{font-family:Exo2;src:url(exo2.ttf) format("truetype");font-weight:600;font-display:swap}
+:root{color-scheme:light;--ink:#0d1424;--pale:#f4f7fb;--green:#35e8ac;--soft:#b9c4d8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;background:var(--ink)}
+body{margin:0;background:var(--pale);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+h1,h2,h3,.n,.btn,nav{font-family:Exo2,system-ui,sans-serif;font-weight:600}
+h1,h2,h3,p,dl,dd{margin:0}h1,h2{text-wrap:balance;line-height:1.08}
+h1{font-size:clamp(36px,5.2vw,64px)}h2{font-size:clamp(29px,3.6vw,44px)}h3{font-size:clamp(23px,2.2vw,28px);line-height:1.2}
+a{color:inherit}a:focus-visible{outline:3px solid var(--green);outline-offset:4px;border-radius:4px}
+.w{max-width:1200px;margin:auto}
+header,section,footer{padding:clamp(56px,7vw,96px) max(5vw,20px)}
+.hero{background:var(--ink);color:var(--pale);padding-top:0;padding-bottom:0;overflow:clip}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 28px;padding:20px 0}
+nav .logo{margin-right:auto;display:block;line-height:0}nav .logo svg{width:178px;height:auto}
+nav a:not(.logo){text-decoration:none;padding:10px 0}nav a:not(.logo):hover{color:var(--green)}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:center;gap:clamp(20px,4vw,64px)}
+.top>div{padding:40px 0 72px}.lead{font-size:clamp(18px,1.6vw,21px);color:var(--soft);max-width:34em;margin:22px 0 32px}
+.mark{display:block;width:118%;height:auto;margin:-10px -18% -4px 0}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border-radius:4px;background:var(--green);color:var(--ink);text-decoration:none;margin:0 20px 12px 0}
+.btn:hover{background:#7bf3cb}.link{display:inline-flex;align-items:center;min-height:50px;text-underline-offset:5px}
+.serv{margin-top:clamp(28px,4vw,52px)}
+.serv div{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:8px 40px;padding:28px 0;border-top:2px solid var(--ink)}
+.serv p{max-width:34em}
+.game{background:#070a18;color:var(--pale)}
+.gt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(32px,5vw,80px);align-items:center}
+.gt p{color:var(--soft);margin:20px 0 30px;max-width:34em}
+dl{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:12px;margin-bottom:22px;max-width:460px}
+dl div{display:flex;flex-direction:column-reverse}dt{color:var(--soft);font-size:15px}.n{font-size:clamp(32px,3.6vw,46px);line-height:1.1}
+.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,1.4vw,18px);align-items:start}
+.shots img{display:block;width:100%;height:auto;border-radius:clamp(8px,1.2vw,16px)}.shots img:nth-child(2){margin-top:clamp(20px,4vw,56px)}
+.hop{background:#dff1e2}.hop .gt{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}.hop .gt p{color:#2f4038}.hop dt{color:#2f4038}.hop dl{grid-template-columns:repeat(3,auto);max-width:340px}
+.hop .shots img:nth-child(2){margin-top:0}.hop .shots img:nth-child(odd){margin-top:clamp(20px,4vw,56px)}
+.talk{background:var(--green)}.talk p{margin:16px 0 28px;font-size:19px}
+.mail{font:600 clamp(21px,3.7vw,44px)/1.2 Exo2,system-ui,sans-serif;text-underline-offset:.18em;text-decoration-thickness:3px;overflow-wrap:anywhere}
+.talk a:focus-visible{outline-color:var(--ink)}
+a.two{margin-right:24px}
+.doc{max-width:720px;margin:auto}.doc h1{font-size:clamp(32px,4.4vw,48px);margin-bottom:20px}.doc h2{font-size:23px;line-height:1.25;margin:38px 0 10px}.doc p+p{margin-top:12px}.doc ul{margin:0 0 12px;padding-left:22px}.doc li{margin:6px 0}.doc a{color:#0a7a58;overflow-wrap:anywhere}
+footer{background:var(--ink);color:var(--soft);font-size:15px;padding-block:36px}footer .w{display:flex;flex-wrap:wrap;gap:8px 32px}footer p:first-child{margin-right:auto}
+footer a{display:inline-block;padding:4px 0}
+@media(max-width:760px){.hop .shots{order:2}.top,.gt,.hop .gt,.serv div{grid-template-columns:minmax(0,1fr)}.top>div{padding:26px 0 0}.mark{width:112%;margin:0 -12% -4px 0}nav{gap:0 22px}nav .logo{width:100%}nav .logo svg{width:160px}footer p:first-child{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header class="hero"><div class="w"><nav><a class="logo" href="en.html"><svg role="img" aria-label="Zmyslab" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1143 259" width="1143" height="259"><g transform="translate(-29.44 -29.44) scale(0.62)"><path fill="#F4F7FB" d="M112 112H286L236 184H112Z"/><path fill="#35E8AC" d="M312 112H400L200 400H112Z"/><path fill="#F4F7FB" d="M276 328H400V400H226Z"/></g><g transform="translate(262 81)"><g fill="none" stroke-width="22" stroke-linejoin="miter"><path transform="translate(0.0 0)" fill="#F4F7FB" stroke="none" d="M0 0H98V21L32 98H98V120H0V99L66 22H0Z"/><path transform="translate(137.0 0)" d="M0 120V11H36A32 32 0 0 1 68 43V120M68 43A32 32 0 0 1 100 11H104A32 32 0 0 1 136 43V120" stroke="#F4F7FB"/><path transform="translate(321.0 0)" d="M0 0V77A32 32 0 0 0 32 109H80M80 0V126A32 32 0 0 1 48 158H8" stroke="#F4F7FB"/><path transform="translate(449.0 0)" d="M74 11H28A24.5 24.5 0 0 0 28 60H50A24.5 24.5 0 0 1 50 109H2" stroke="#F4F7FB"/><path transform="translate(574.0 0)" d="M0 -50V120" stroke="#35E8AC"/><path transform="translate(622.0 0)" d="M80 120V11H32A32 32 0 0 0 0 43V77A32 32 0 0 0 32 109H80" stroke="#35E8AC"/><path transform="translate(750.0 0)" d="M0 -50V109H48A32 32 0 0 0 80 77V43A32 32 0 0 0 48 11H0" stroke="#35E8AC"/></g></g></svg></a><a href="#services">Services</a><a href="#aeroflip">AeroFlip</a><a href="#hop">Hop, Shepherd!</a><a href="#contact">Contact</a><a href="index.html" lang="pl">Polski</a></nav>
+<div class="top"><div><h1>Games, apps and websites</h1><p class="lead">Zmyslab is a software studio from Poland. It makes its own games, and builds apps and websites for clients.</p><a class="btn" href="mailto:zmyslab.studio@gmail.com">Email the studio</a><a class="link" href="#aeroflip">See AeroFlip</a></div>
+<svg class="mark" viewBox="96 104 316 304" role="img" aria-label="The Zmyslab mark, with a scene from the game AeroFlip inside its slash"><defs><clipPath id="s"><path d="M312 112H400L200 400H112Z"/></clipPath></defs>
+<path fill="#f4f7fb" d="M112 112H286L236 184H112Z"/><path fill="#f4f7fb" d="M276 328H400V400H226Z"/>
+<g clip-path="url(#s)"><path fill="#35e8ac" d="M312 112H400L200 400H112Z"/><g transform="rotate(34.78 256 256)"><image href="hero.webp" x="153" y="52" width="206" height="408" preserveAspectRatio="xMidYMid slice"/></g></g>
+<path fill="#35e8ac" d="M392 112H400L200 400H192Z"/><path fill="#35e8ac" d="M312 112H320L120 400H112Z"/></svg></div></div></header>
+<main><section id="services"><div class="w"><h2>What Zmyslab makes</h2><div class="serv"><div><h3>Mobile games</h3><p>From idea and prototype to store release. AeroFlip is now being tested on Android, and Hop, Shepherd! is getting ready for iPhone.</p></div>
+<div><h3>Mobile apps</h3><p>Apps for iPhone and Android, for example for an online shop or a service business.</p></div>
+<div><h3>Websites and online shops</h3><p>Company sites and shops that load fast and are comfortable to use on a phone.</p></div></div></div></section>
+<section class="game" id="aeroflip"><div class="w gt"><div><h2>AeroFlip: a space shooter built on one flip</h2><p>Your plane has two sides and two weapons. A flip switches the weapon, and a flip right before a hit sends the bullets back. The game works offline.</p><dl><div><dt>chapters</dt><dd class="n">6</dd></div><div><dt>stages</dt><dd class="n">62</dd></div><div><dt>bosses</dt><dd class="n">12</dd></div><div><dt>languages</dt><dd class="n">14</dd></div></dl><a class="link two" href="terms.html">Terms of use</a><a class="link" href="privacy.html">Privacy policy</a></div><div class="shots"><img src="shot1.webp" width="540" height="960" alt="Fighting the boss Orbit Warden" loading="lazy"><img src="shot2.webp" width="540" height="960" alt="The hangar with plane equipment" loading="lazy"><img src="shot3.webp" width="540" height="960" alt="Fighting the boss Crimson Eye" loading="lazy"></div></div></section>
+<section class="hop" id="hop"><div class="w gt"><div class="shots"><img src="hop-en1.webp" width="540" height="1173" alt="The dog bounces off the sheep at the golden farm" loading="lazy"><img src="hop-en2.webp" width="540" height="1173" alt="The dog on a ledge among snowy peaks" loading="lazy"><img src="hop-en3.webp" width="540" height="1173" alt="A night jump towards the top of the tower" loading="lazy"></div><div><h2>Hop, Shepherd! Up the tower for a lost sheep</h2><p>A white shepherd dog jumps up ever taller towers to rescue sheep. The longer you hold, the higher it jumps. A rescued sheep then helps out: call it with a woof and it works as a trampoline. No ads, no purchases, no internet needed.</p><dl><div><dt>levels</dt><dd class="n">13</dd></div><div><dt>lands</dt><dd class="n">5</dd></div><div><dt>ads</dt><dd class="n">0</dd></div></dl><a class="link" href="hop-privacy.html">Game privacy policy</a></div></div></section>
+<section class="talk" id="contact"><div class="w"><h2>Have an idea for a game, app or website?</h2><p>Describe it in a few sentences: what it should do and who it is for.</p><a class="mail" href="mailto:zmyslab.studio@gmail.com">zmyslab.studio@gmail.com</a></div></section></main>
+<footer><div class="w"><p>Zmyslab, 05-510 Czarnów, Poland.<br>This site uses no cookies and no analytics.</p><a href="terms.html">Terms of use</a><a href="privacy.html">Privacy policy</a><a href="https://www.instagram.com/zmyslab.studio/">Instagram</a><a href="https://www.facebook.com/profile.php?id=61597631656092">Facebook</a></div></footer>
+</body></html>
