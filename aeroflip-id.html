@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AeroFlip: Tembak Antariksa</title><meta name="description" content="Balik pesawat, ganti senjata, kalahkan 12 bos. Gratis dan bisa dimainkan offline di Android.">
+<title>AeroFlip: Tembak Antariksa</title><meta name="description" content="Balik pesawat, ganti senjata, kalahkan 12 bos. Gratis dan bisa dimainkan offline.">
 <meta property="og:title" content="AeroFlip: Tembak Antariksa"><meta property="og:description" content="Balik pesawat, ganti senjata, kalahkan 12 bos. Gratis dan bisa dimainkan offline."><meta property="og:type" content="website"><meta property="og:image" content="https://zmyslab.github.io/af-id1.webp">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <style>
@@ -31,7 +31,11 @@ footer{font-size:14px;color:#b9c4d8}footer a{color:inherit;margin-right:18px}
 </main>
 <footer><p>Zmyslab. Halaman ini tidak memakai cookie atau statistik.</p><a href="privacy.html">Kebijakan privasi (Inggris)</a><a href="en.html">Zmyslab</a></footer>
 <script>
-// ?f=<film> z linku reklamy trafia do UTM sklepu; tylko znane wartości.
-var f=new URLSearchParams(location.search).get('f');
-if(['a_flip','b_bossowie','c_offline'].indexOf(f)>=0)document.querySelectorAll('.btn').forEach(function(a){a.href+='_'+f});
+// ?f=<film> z linku reklamy trafia do UTM sklepu; tylko znane wartości. iPhone i iPad dostają App Store.
+var f=new URLSearchParams(location.search).get('f'),n=navigator,
+ios=/iPhone|iPad|iPod/.test(n.userAgent)||(/Macintosh/.test(n.userAgent)&&n.maxTouchPoints>1);
+document.querySelectorAll('.btn').forEach(function(a){
+if(ios){a.href='https://apps.apple.com/app/id6852727271';a.textContent='Buka di App Store'}
+else if(['a_flip','b_bossowie','c_offline'].indexOf(f)>=0)a.href+='_'+f});
+if(ios)document.querySelector('.note').textContent='Gratis untuk iPhone. Bisa dimainkan offline.';
 </script></body></html>
