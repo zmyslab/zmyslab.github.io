@@ -29,12 +29,13 @@ footer{font-size:14px;color:#b9c4d8}footer a{color:inherit;margin-right:18px}
 <ul><li>6 bab, 62 stage, dan 12 bos</li><li>8 pesawat dengan skill pasif masing-masing</li><li>Pilih satu dari tiga kartu skill setiap naik level</li><li>Main di pesawat, di kereta, atau di tempat tanpa sinyal</li></ul>
 <a class="btn" href="https://play.google.com/store/apps/details?id=com.zmyslab.aeroflip&amp;utm_source=meta&amp;utm_campaign=test_id">Buka di Google Play</a>
 </main>
-<footer><p>Zmyslab. Halaman ini tidak memakai cookie atau statistik.</p><a href="privacy.html">Kebijakan privasi (Inggris)</a><a href="en.html">Zmyslab</a></footer>
+<footer><p>Zmyslab. Tanpa cookie. Kami hanya menghitung jumlah kunjungan dan klik, tanpa data pribadi.</p><a href="privacy.html">Kebijakan privasi (Inggris)</a><a href="en.html">Zmyslab</a></footer>
+<script src="licznik.js"></script>
 <script>
 // ?f=<film> z linku reklamy trafia do UTM sklepu; tylko znane wartości. iPhone i iPad dostają App Store.
-var f=new URLSearchParams(location.search).get('f'),n=navigator,
-ios=/iPhone|iPad|iPod/.test(n.userAgent)||(/Macintosh/.test(n.userAgent)&&n.maxTouchPoints>1);
-document.querySelectorAll('.btn').forEach(function(a){
+var f=new URLSearchParams(location.search).get('f');
+licz(f,'wejscie');
+document.querySelectorAll('.btn').forEach(function(a){a.addEventListener('click',function(){licz(f,'sklep')});
 if(ios){a.href='https://apps.apple.com/app/id6852727271';a.textContent='Buka di App Store'}
 else if(['a_flip','b_bossowie','c_offline'].indexOf(f)>=0)a.href+='_'+f});
 if(ios)document.querySelector('.note').textContent='Gratis untuk iPhone. Bisa dimainkan offline.';

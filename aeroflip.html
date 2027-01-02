@@ -3,13 +3,14 @@
 <title>AeroFlip: Space Shooter</title><meta name="description" content="Flip your ship, switch weapons, beat 12 bosses. Free and playable offline.">
 <meta property="og:title" content="AeroFlip: Space Shooter"><meta property="og:description" content="Flip your ship, switch weapons, beat 12 bosses. Free and playable offline."><meta property="og:type" content="website"><meta property="og:image" content="https://zmyslab.github.io/shot1.webp">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
+<script src="licznik.js"></script>
 <script>
 // Jeden link do gry: iPhone i iPad -> App Store, Android -> Google Play, komputer zostaje i widzi oba przyciski.
 // ?s=<skąd> (litery, cyfry, _ i -) trafia do utm_source w Google Play.
-var n=navigator,u=n.userAgent,s=(new URLSearchParams(location.search).get('s')||'').replace(/[^\w-]/g,'').slice(0,40),
+var s=(new URLSearchParams(location.search).get('s')||'').replace(/[^\w-]/g,'').slice(0,40),
 play='https://play.google.com/store/apps/details?id=com.zmyslab.aeroflip'+(s?'&utm_source='+s+'&utm_campaign=link':'');
-if(/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&n.maxTouchPoints>1))location.replace('https://apps.apple.com/app/id6852727271');
-else if(/Android/.test(u))location.replace(play);
+licz(s,'wejscie');
+if(ios||android){licz(s,'sklep');location.replace(ios?'https://apps.apple.com/app/id6852727271':play)}
 </script>
 <style>
 @font-face{font-family:Exo2;src:url(exo2.ttf) format("truetype");font-weight:600;font-display:swap}
@@ -21,4 +22,4 @@ a:focus-visible{outline:3px solid #fff;outline-offset:3px}.back{color:#b9c4d8;ma
 </style></head><body><main><h1>AeroFlip</h1><p>Flip your ship, switch weapons, beat 12 bosses. Free and playable offline.</p>
 <a class="btn" href="https://apps.apple.com/app/id6852727271">App Store</a>
 <a class="btn" id="play" href="https://play.google.com/store/apps/details?id=com.zmyslab.aeroflip">Google Play</a>
-<a class="back" href="en.html">Zmyslab</a></main><script>document.getElementById('play').href=play</script></body></html>
+<a class="back" href="en.html">Zmyslab</a></main><script>document.getElementById('play').href=play;document.querySelectorAll('.btn').forEach(function(a){a.addEventListener('click',function(){licz(s,'sklep')})})</script></body></html>
