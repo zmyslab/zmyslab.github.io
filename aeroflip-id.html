@@ -10,33 +10,41 @@ html{background:#070a18}
 body{margin:0;background:#070a18;color:#f4f7fb;font:17px/1.55 system-ui,-apple-system,Roboto,sans-serif}
 main,footer{max-width:960px;margin:auto;padding:24px 20px}
 h1,h2,.btn{font-family:Exo2,system-ui,sans-serif;font-weight:600;line-height:1.12;margin:0;text-wrap:balance}
-h1{font-size:clamp(32px,8vw,54px)}h2{font-size:24px;margin:36px 0 12px}
+h1{font-size:28px;margin:28px 0 0}h2{font-size:24px;margin:36px 0 12px}
 p{margin:12px 0 20px;color:#b9c4d8;max-width:36em}
 .btn{display:flex;align-items:center;justify-content:center;min-height:58px;max-width:420px;padding:0 24px;border-radius:6px;background:#35e8ac;color:#0d1424;font-size:20px;text-decoration:none}
 .btn:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:3px}
-.note{font-size:15px;margin:10px 0 24px}
-.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.top{display:flex;align-items:center;gap:16px;color:inherit;text-decoration:none;margin-bottom:18px}
+.top img{border-radius:17px;flex:none}.top strong{display:block;font:600 32px/1.1 Exo2,system-ui,sans-serif}
+.note{display:block;font-size:16px;color:#b9c4d8;margin-top:5px}
+.bar{position:fixed;left:0;right:0;bottom:0;padding:10px 20px calc(10px + env(safe-area-inset-bottom));background:#070a18;border-top:1px solid #26304a;visibility:hidden}
+.bar.on{visibility:visible}.bar .btn{margin:auto}
+.shots{margin-top:20px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 .shots img{display:block;width:100%;height:auto;border-radius:10px}
 ul{margin:0 0 28px;padding-left:20px;color:#b9c4d8}li{margin:8px 0}
-footer{font-size:14px;color:#b9c4d8}footer a{color:inherit;margin-right:18px}
+footer{font-size:14px;color:#b9c4d8;padding-bottom:110px}footer a{color:inherit;margin-right:18px}
 </style></head><body><main>
-<h1>AeroFlip: satu tombol, dua senjata</h1>
+<a class="top toko" href="https://play.google.com/store/apps/details?id=com.zmyslab.aeroflip&amp;utm_source=meta&amp;utm_campaign=test_id"><img src="af-icon.webp" width="76" height="76" alt=""><span><strong>AeroFlip</strong><span class="note">Gratis untuk Android. Bisa offline.</span></span></a>
+<a class="btn toko" href="https://play.google.com/store/apps/details?id=com.zmyslab.aeroflip&amp;utm_source=meta&amp;utm_campaign=test_id"><span class="t">Instal gratis di Google Play</span></a>
+<a class="shots toko" href="https://play.google.com/store/apps/details?id=com.zmyslab.aeroflip&amp;utm_source=meta&amp;utm_campaign=test_id" aria-label="Instal AeroFlip"><img src="af-id1.webp" width="540" height="960" alt="Pesawat berbalik di tengah pertempuran"><img src="af-id2.webp" width="540" height="960" alt="Pertarungan melawan bos"><img src="af-id3.webp" width="540" height="960" alt="Perlengkapan pesawat"></a>
+<h1>Satu tombol, dua senjata</h1>
 <p>Balik pesawatmu dan senjatanya berganti. Balik tepat sebelum kena, dan peluru kembali ke musuh.</p>
-<a class="btn" href="https://play.google.com/store/apps/details?id=com.zmyslab.aeroflip&amp;utm_source=meta&amp;utm_campaign=test_id">Buka di Google Play</a>
-<p class="note">Gratis untuk Android. Bisa dimainkan offline.</p>
-<div class="shots"><img src="af-id1.webp" width="540" height="960" alt="Pesawat berbalik di tengah pertempuran"><img src="af-id2.webp" width="540" height="960" alt="Pertarungan melawan bos"><img src="af-id3.webp" width="540" height="960" alt="Perlengkapan pesawat"></div>
 <h2>Apa yang menunggumu</h2>
 <ul><li>6 bab, 62 stage, dan 12 bos</li><li>8 pesawat dengan skill pasif masing-masing</li><li>Pilih satu dari tiga kartu skill setiap naik level</li><li>Main di pesawat, di kereta, atau di tempat tanpa sinyal</li></ul>
-<a class="btn" href="https://play.google.com/store/apps/details?id=com.zmyslab.aeroflip&amp;utm_source=meta&amp;utm_campaign=test_id">Buka di Google Play</a>
 </main>
+<div class="bar"><a class="btn toko" href="https://play.google.com/store/apps/details?id=com.zmyslab.aeroflip&amp;utm_source=meta&amp;utm_campaign=test_id"><span class="t">Instal gratis di Google Play</span></a></div>
 <footer><p>Zmyslab. Tanpa cookie. Kami hanya menghitung jumlah kunjungan dan klik, tanpa data pribadi.</p><a href="privacy.html">Kebijakan privasi (Inggris)</a><a href="en.html">Zmyslab</a></footer>
 <script src="licznik.js"></script>
 <script>
 // ?f=<film> z linku reklamy trafia do UTM sklepu; tylko znane wartości. iPhone i iPad dostają App Store.
 var f=new URLSearchParams(location.search).get('f');
 licz(f,'wejscie');
-document.querySelectorAll('.btn').forEach(function(a){a.addEventListener('click',function(){licz(f,'sklep')});
-if(ios){a.href='https://apps.apple.com/app/id6852727271';a.textContent='Buka di App Store'}
+// Cała góra strony, zrzuty i przycisk prowadzą do sklepu. Bez automatycznego przekierowania: kampania Mety nie może kierować prosto do sklepu.
+document.querySelectorAll('.toko').forEach(function(a){a.addEventListener('click',function(){licz(f,'sklep')});
+if(ios)a.href='https://apps.apple.com/app/id6852727271';
 else if(['a_flip','b_bossowie','c_offline'].indexOf(f)>=0)a.href+='_'+f});
-if(ios)document.querySelector('.note').textContent='Gratis untuk iPhone. Bisa dimainkan offline.';
+if(ios){document.querySelectorAll('.t').forEach(function(t){t.textContent='Instal gratis di App Store'});
+document.querySelector('.note').textContent='Gratis untuk iPhone. Bisa offline.'}
+// Dolny pasek pojawia się, gdy główny przycisk zniknie z ekranu.
+if('IntersectionObserver' in window)new IntersectionObserver(function(e){document.querySelector('.bar').classList.toggle('on',!e[0].isIntersecting)}).observe(document.querySelector('main .btn'));
 </script></body></html>
