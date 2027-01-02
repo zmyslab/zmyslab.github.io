@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AeroFlip: Tembak Antariksa</title><meta name="description" content="Balik pesawat, ganti senjata, kalahkan 12 bos. Gratis dan bisa dimainkan offline di Android.">
+<meta property="og:title" content="AeroFlip: Tembak Antariksa"><meta property="og:description" content="Balik pesawat, ganti senjata, kalahkan 12 bos. Gratis dan bisa dimainkan offline."><meta property="og:type" content="website"><meta property="og:image" content="https://zmyslab.github.io/af-id1.webp">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:Exo2;src:url(exo2.ttf) format("truetype");font-weight:600;font-display:swap}
+*{box-sizing:border-box}
+html{background:#070a18}
+body{margin:0;background:#070a18;color:#f4f7fb;font:17px/1.55 system-ui,-apple-system,Roboto,sans-serif}
+main,footer{max-width:960px;margin:auto;padding:24px 20px}
+h1,h2,.btn{font-family:Exo2,system-ui,sans-serif;font-weight:600;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,8vw,54px)}h2{font-size:24px;margin:36px 0 12px}
+p{margin:12px 0 20px;color:#b9c4d8;max-width:36em}
+.btn{display:flex;align-items:center;justify-content:center;min-height:58px;max-width:420px;padding:0 24px;border-radius:6px;background:#35e8ac;color:#0d1424;font-size:20px;text-decoration:none}
+.btn:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.note{font-size:15px;margin:10px 0 24px}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.shots img{display:block;width:100%;height:auto;border-radius:10px}
+ul{margin:0 0 28px;padding-left:20px;color:#b9c4d8}li{margin:8px 0}
+footer{font-size:14px;color:#b9c4d8}footer a{color:inherit;margin-right:18px}
+</style></head><body><main>
+<h1>AeroFlip: satu tombol, dua senjata</h1>
+<p>Balik pesawatmu dan senjatanya berganti. Balik tepat sebelum kena, dan peluru kembali ke musuh.</p>
+<a class="btn" href="https://play.google.com/store/apps/details?id=com.zmyslab.aeroflip&amp;utm_source=meta&amp;utm_campaign=test_id">Buka di Google Play</a>
+<p class="note">Gratis untuk Android. Bisa dimainkan offline.</p>
+<div class="shots"><img src="af-id1.webp" width="540" height="960" alt="Pesawat berbalik di tengah pertempuran"><img src="af-id2.webp" width="540" height="960" alt="Pertarungan melawan bos"><img src="af-id3.webp" width="540" height="960" alt="Perlengkapan pesawat"></div>
+<h2>Apa yang menunggumu</h2>
+<ul><li>6 bab, 62 stage, dan 12 bos</li><li>8 pesawat dengan skill pasif masing-masing</li><li>Pilih satu dari tiga kartu skill setiap naik level</li><li>Main di pesawat, di kereta, atau di tempat tanpa sinyal</li></ul>
+<a class="btn" href="https://play.google.com/store/apps/details?id=com.zmyslab.aeroflip&amp;utm_source=meta&amp;utm_campaign=test_id">Buka di Google Play</a>
+</main>
+<footer><p>Zmyslab. Halaman ini tidak memakai cookie atau statistik.</p><a href="privacy.html">Kebijakan privasi (Inggris)</a><a href="en.html">Zmyslab</a></footer>
+<script>
+// ?f=<film> z linku reklamy trafia do UTM sklepu; tylko znane wartości.
+var f=new URLSearchParams(location.search).get('f');
+if(['a_flip','b_bossowie','c_offline'].indexOf(f)>=0)document.querySelectorAll('.btn').forEach(function(a){a.href+='_'+f});
+</script></body></html>
